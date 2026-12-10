@@ -22,7 +22,7 @@ TexturedBackground {
 TexturedBackgroundLight {
 }
 RectangleArena {
-  floorSize 2 2
+  floorSize 4 4
 }
 WoodenBox {
   translation -0.683174 0.2 0.05
